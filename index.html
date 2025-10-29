@@ -1,6 +1,12 @@
 <html>
     <head>
         <title>Merlin Landing Page</title>
+
+        <!-- internal css -->
+         <style>
+            
+         </style>
+         <link rel="stylesheet" href="css/style.css"/>
             </head>
     <body>
         
@@ -9,24 +15,60 @@
             <!-- host other elements -->
              <!-- this is a navbar link / anchor links -->
              <nav>
-             <a>Home</a>
-             <a>About</a>
-             <a>Apply Here</a>
+             <a href="index.html">Home</a>
+             <a href="public/about.html">About</a>
+             <a href="https://mastercad.com" target="_blank">Apply Here</a>
              <a>School outlook</a>
              </nav>
          </div>
          <div>
             <!-- side menu listing -->
-             2
+             <!-- ol list example -->
+              <ol>
+                <li>grades</li>
+                <li>attendance</li>
+              </ol>
+              <!-- unordered lists -->
+               <ul>
+                <li>meet recordings</li>
+                <li>support</li>
+               </ul>
          </div>
          <div>
             <!-- a paragraph is an example of a block element -->
-<p>Welcome</p>
+            <p style="color:blue; text-align: center">Welcome</p>
         <button>click here</button>
+        <button id="btn2">click here again</button>
+        <button class="generalstyle">click 3</button>
+        <!-- table element -->
+         <table class="generalstyle">
+            <tr>
+                <!-- columns -->
+                 <th>student name</th>
+                 <th>scores</th>
+                 <th>student id</th>
+                 <th>assessment</th>
+            </tr>
+            <tr>
+                <td>peter kuria</td>
+                <td>90</td>
+                <td>4</td>
+                <td>2</td>
+            </tr>
+         </table>
+         <img src="assets/IMG_0024.jpg" alt="my profile pic" width="300" height="200"/>
          </div>
          <div>
             <!-- footer -->
-             4
+             <!-- contact form -->
+              <form>
+                <input type="text" placeholder="Enter Full Name" name="full_name"/>
+                <input type="email" placeholder="Enter Email" name="email"/>
+                <input type="number" placeholder="Enter Phone Number" name="phone"/>
+                <input type="file" placeholder="Add attachment" name="attachment"/>
+                <input type="submit" value="submit"/>
+                <input type="reset" value="Reset"/>
+              </form>
          </div>
     </body>
 </html>
