@@ -1,73 +1,27 @@
 <html>
+     <!--  the html elements contains the head and body elements as content   -->
     <head>
-        <title>Merlin Landing Page</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <!-- Latest compiled and minified CSS -->
+        <!-- head elements represents attributes/more information about the metadata of the web page -->
+         <!-- stylings , fonts , : link to css pages for styling purposes  -->
+          <!-- title of the window/active tab of the webpage -->
+           <title>Merlin Class Home</title>
+           <meta name="viewport" content="width=device-width, initial-scale=1.0">
+           <!-- Latest compiled and minified CSS -->
            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
            <!-- Latest compiled JavaScript -->
            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- internal css -->
-         <style>
-            /* 1. make the container div become a gid container */
-            #grid-container {
-                display: grid;
-                grid-template-areas: 
-                'n n n n'
-                's m m m'
-                'f f f f'
-                ;
-
-            }
-            #navbar {
-            
-                grid-area: n;
-                margin: 5px;
-            }
-            #sidemenu {
-            
-                grid-area: s;
-                margin: 5px;
-            }
-            #maincontent {
-                background-color: blueviolet;
-                grid-area: m;
-                margin: 5px;
-                        }
-             #footer {
-                background-color: chartreuse;
-                grid-area: f;
-                margin: 5px;
-             }  
-             #flex-container {
-                display: flex;
-                flex-direction: column-reverse;
-                justify-content: space-evenly;
-             }
-                      /*media queries  */
-                      @media screen and (max-width: 768px) {
-                        #grid-container {
-                display: grid;
-                grid-template-areas: 
-                'n n n n'
-                's m m m'
-                'f f f f'
-                ;
-
-            }
-            #footer {
-                background-color: black;
-            }
-                      }
-                        </style>
-         <link rel="stylesheet" href="css/style.css"/>
-            </head>
+           <!-- internal css -->
+            <style>
+              
+            </style>
+            <link rel="stylesheet" href="css/style.css" />
+    </head>    
     <body>
         <div id="grid-container">
-            <div id="navbar">
-                <!-- A grey horizontal navbar that becomes vertical on small screens -->
-<nav class="navbar navbar-expand-sm bg-light">
-
+              <div id="navbar">
+                   <!-- A grey horizontal navbar that becomes vertical on small screens -->
+<nav class="navbar navbar-expand-sm bg-light justify-content-center">
   <div class="container-fluid">
     <!-- Links -->
     <ul class="navbar-nav">
@@ -75,44 +29,71 @@
         <a class="nav-link" href="index.html">Home</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#">About us</a>
+        <a class="nav-link" href="#">About Us</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#">Apply here</a>
+        <a class="nav-link" href="#">Apply Here</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#">School outlook</a>
+        <a class="nav-link" href="#">School Outlook</a>
       </li>
     </ul>
   </div>
-
 </nav>
-            </div>
-            <div id="sidemenu">
-                <div id="flex-container">
-               <div>
-                    <p class="text-centre">
-                <a href="#">Grades</a>
-               </p>
-                </div>
-                  <div>
-                    <p class="text-centre">
-                <a href="#">Meeting Recordings</a>
-               </p>
-                </div>
-                  <div>
-                    <p class="text-centre">
-                <a href="#">Attendance</a>
-               </p>
-                </div>
-                  <div>
-                    <p class="text-centre">
-                <a href="#">Support</a>
-               </p>
-                </div>
-            </div>
-            <div id="maincontent">Main Content</div>
-            <div id="footer">Footer</div>
+              </div>
+              <div id="sideMenu">
+                   <div id="flex-container">
+                            <div>
+                                 <p class="text-center">
+                                    <a href="#">Grades</a>
+                                 </p>
+                            </div>
+                            <div>
+                                <p class="text-center">
+                                    <a href="#">Attendance</a>
+                                 </p>
+                            </div>
+                            <div>
+                                <p class="text-center">
+                                    <a href="#">Meet Recordings</a>
+                                 </p>
+                            </div>
+                            <div>
+                                <p class="text-center">
+                                    <a href="#">Help / Support</a>
+                                 </p>
+                            </div>
+                   </div>
+              </div>
+              <div id="mainContent">
+                   <p id="paraJs">Hello JS implementation example here</p>
+                   <button class="btn btn-success" id="clickEffect">Click Me to change content</button>
+              </div>
+              <div id="footer" class="container">
+<form action="" id="contactForm">
+  <div class="mb-3 mt-3">
+    <label for="email" class="form-label">Email:</label>
+    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+  </div>
+  <div class="mb-3">
+    <label for="phoneNo" class="form-label">Phone Number:</label>
+    <input type="number" class="form-control" id="phoneNo" placeholder="Enter Phone" name="phoneNo">
+  </div>
+  <div class="mb-3">
+    <label for="phoneNo" class="form-label">Full Name:</label>
+    <input type="text" class="form-control" id="fName" placeholder="Enter Phone" name="fName">
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+
+              </div>
         </div>
+    
+        <!-- write JS / JS needs HTML elements to work with if utilized F.E implementation tool -->
+        <script>
+        </script>
+        <!-- or you can link the html to an external JS file -->
+         <script src="js/script.js" defer></script>
     </body>
-    </html>
+</html>
